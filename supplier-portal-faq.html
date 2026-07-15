@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supplier Portal — Frequently Asked Questions | Northfield Semiconductor</title>
+<meta name="description" content="Public FAQ for Northfield Semiconductor suppliers: registration, invoicing, payment terms, and PO acknowledgment.">
+<style>
+  :root{
+    --ink:#1a2233;
+    --ink-soft:#4a5567;
+    --line:#dfe4ea;
+    --panel:#f7f9fb;
+    --navy:#1f3864;
+    --teal:#0e7c7b;
+    --amber:#b08d57;
+    --bg:#ffffff;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --sans: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+  }
+  a{color:var(--teal);}
+
+  .topbar{
+    border-bottom:1px solid var(--line);
+    padding:14px 32px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:13px;
+    letter-spacing:.04em;
+    color:var(--ink-soft);
+  }
+  .topbar .brand{
+    font-weight:700;
+    color:var(--navy);
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    font-size:13px;
+  }
+  .topbar .tag{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--teal);
+    border:1px solid var(--teal);
+    padding:2px 8px;
+    border-radius:2px;
+  }
+
+  .hero{
+    max-width:920px;
+    margin:0 auto;
+    padding:64px 32px 40px;
+  }
+  .hero .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--teal);
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    margin-bottom:14px;
+  }
+  .hero h1{
+    font-size:38px;
+    line-height:1.15;
+    margin:0 0 14px;
+    color:var(--navy);
+    letter-spacing:-0.01em;
+  }
+  .hero p.lede{
+    font-size:17px;
+    color:var(--ink-soft);
+    max-width:640px;
+    margin:0;
+  }
+
+  .divider{
+    max-width:920px;
+    margin:0 auto;
+    border:none;
+    border-top:1px solid var(--line);
+  }
+
+  .wrap{
+    max-width:920px;
+    margin:0 auto;
+    padding:40px 32px 90px;
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:48px;
+  }
+  @media (max-width:720px){
+    .wrap{grid-template-columns:1fr; gap:8px;}
+    .toc{display:none;}
+  }
+
+  .toc{
+    position:sticky;
+    top:24px;
+    align-self:start;
+    font-size:13px;
+  }
+  .toc .toc-label{
+    font-family:var(--mono);
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--ink-soft);
+    margin-bottom:10px;
+  }
+  .toc ul{list-style:none;margin:0;padding:0;}
+  .toc li{margin-bottom:8px;}
+  .toc a{
+    color:var(--ink-soft);
+    text-decoration:none;
+    border-left:2px solid transparent;
+    padding-left:10px;
+    display:block;
+  }
+  .toc a:hover{color:var(--navy); border-left-color:var(--amber);}
+
+  section.faq-section{
+    margin-bottom:52px;
+    scroll-margin-top:24px;
+  }
+  section.faq-section h2{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--teal);
+    font-family:var(--mono);
+    margin:0 0 4px;
+  }
+  section.faq-section h3.section-title{
+    font-size:24px;
+    color:var(--navy);
+    margin:0 0 20px;
+    letter-spacing:-0.01em;
+  }
+
+  .qa{
+    border-top:1px solid var(--line);
+    padding:20px 0;
+  }
+  .qa:last-child{border-bottom:1px solid var(--line);}
+  .qa .q{
+    font-weight:600;
+    color:var(--ink);
+    margin:0 0 8px;
+    font-size:15.5px;
+  }
+  .qa .a{
+    color:var(--ink-soft);
+    margin:0;
+    font-size:15px;
+  }
+  .qa .a strong{color:var(--ink);}
+  .qa .a code{
+    font-family:var(--mono);
+    background:var(--panel);
+    padding:1px 6px;
+    border-radius:3px;
+    font-size:13.5px;
+    color:var(--navy);
+  }
+
+  .callout{
+    background:var(--panel);
+    border-left:3px solid var(--amber);
+    padding:16px 20px;
+    font-size:14.5px;
+    color:var(--ink-soft);
+    margin:24px 0 0;
+  }
+  .callout strong{color:var(--navy);}
+
+  .contact-card{
+    background:var(--navy);
+    color:#ffffff;
+    border-radius:6px;
+    padding:28px 30px;
+    margin-top:8px;
+  }
+  .contact-card h3{
+    margin:0 0 6px;
+    font-size:19px;
+  }
+  .contact-card p{
+    margin:0 0 16px;
+    color:#c7d2e6;
+    font-size:14.5px;
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    font-size:14px;
+  }
+  @media (max-width:520px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-grid .item .k{
+    font-family:var(--mono);
+    text-transform:uppercase;
+    font-size:10.5px;
+    letter-spacing:.08em;
+    color:#8fa3c4;
+    margin-bottom:4px;
+  }
+  .contact-grid .item .v{color:#ffffff;}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:26px 32px 40px;
+    max-width:920px;
+    margin:0 auto;
+    font-size:12.5px;
+    color:#95a0af;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand">Northfield Semiconductor · Supplier Portal</span>
+  <span class="tag">PUBLIC — EXTERNAL ACCESS</span>
+</div>
+
+<div class="hero">
+  <div class="eyebrow">Supplier Support</div>
+  <h1>Supplier Portal FAQ</h1>
+  <p class="lede">Answers for current and prospective suppliers on registration, invoicing, payment terms, and purchase order acknowledgment. This page is public and does not contain internal approval workflows or account-specific information.</p>
+</div>
+
+<hr class="divider">
+
+<div class="wrap">
+  <nav class="toc">
+    <div class="toc-label">On this page</div>
+    <ul>
+      <li><a href="#registration">Becoming a Supplier</a></li>
+      <li><a href="#invoicing">Invoice Submission</a></li>
+      <li><a href="#payment-terms">Payment Terms</a></li>
+      <li><a href="#po-ack">PO Acknowledgment</a></li>
+      <li><a href="#contact">Contact Support</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="faq-section" id="registration">
+      <h2>01</h2>
+      <h3 class="section-title">Becoming an Approved Supplier</h3>
+
+      <div class="qa">
+        <p class="q">How do I apply to become a Northfield Semiconductor supplier?</p>
+        <p class="a">Submit a supplier registration request through the Supplier Portal under <strong>Register &gt; New Supplier Application</strong>. You'll need your company's business registration number, relevant quality certifications (e.g., ISO 9001, IATF 16949 where applicable), and two trade references.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">How long does supplier approval typically take?</p>
+        <p class="a">Initial review takes <strong>10–15 business days</strong> after a complete application is received. Categories requiring a quality or safety audit (e.g., cleanroom consumables, chemicals, or critical process materials) may take longer, as an on-site or virtual audit must be scheduled.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">Do I need to re-certify once approved?</p>
+        <p class="a">Yes. Approved suppliers are subject to periodic re-audit, generally on an <strong>annual basis</strong> for standard categories. You will receive an automated notice from the portal at least 60 days before your certification is due to expire.</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="invoicing">
+      <h2>02</h2>
+      <h3 class="section-title">Invoice Submission</h3>
+
+      <div class="qa">
+        <p class="q">How do I submit an invoice?</p>
+        <p class="a">Invoices should be submitted electronically through the Supplier Portal under <strong>Invoices &gt; Submit New Invoice</strong>. Portal submission is preferred; if unavailable, email a PDF invoice to <code>ap-suppliers@northfieldsemi-portal.com</code>.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">What must an invoice include to avoid processing delays?</p>
+        <p class="a">Every invoice must reference a valid <strong>Purchase Order (PO) number</strong>, itemized quantities and unit prices matching the PO, your registered supplier ID, and remit-to bank details on file. Invoices without a valid PO reference are automatically held for manual review, which adds processing time.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">Who do I contact about a delayed or disputed invoice?</p>
+        <p class="a">Portal-submitted invoices include a live status tracker. For invoices unpaid more than 5 business days past their due date, contact Accounts Payable support (see Contact Support below) with your invoice number and PO number.</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="payment-terms">
+      <h2>03</h2>
+      <h3 class="section-title">Standard Payment Terms</h3>
+
+      <div class="qa">
+        <p class="q">What are Northfield Semiconductor's standard payment terms?</p>
+        <p class="a">Standard terms are <strong>net 45 days</strong> from the invoice receipt date, unless a different term is specified in your master supply agreement. An early-payment discount of <strong>2% is available if payment is requested within 10 days</strong> of invoice receipt (2/10 net 45).</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">What currency and payment method are used?</p>
+        <p class="a">Payments are issued in the currency stated on the purchase order — typically USD, EUR, or the supplier's local currency where a regional agreement exists — via electronic funds transfer (EFT). Wire and check payments are available on request but may extend processing time.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">Are payment terms the same for every supplier category?</p>
+        <p class="a">Terms are set at the master agreement level and can vary by category and negotiated contract. The <strong>net 45 / 2-10 net 45</strong> terms above are the company-wide default absent a specific agreement stating otherwise.</p>
+      </div>
+
+      <div class="callout"><strong>Note:</strong> This page describes standard external commercial terms only. It does not reflect internal purchase-approval thresholds, sign-off levels, or requisition status, which are managed internally and are not published here.</div>
+    </section>
+
+    <section class="faq-section" id="po-ack">
+      <h2>04</h2>
+      <h3 class="section-title">Purchase Order Acknowledgment</h3>
+
+      <div class="qa">
+        <p class="q">Do I need to acknowledge a purchase order?</p>
+        <p class="a">Yes. All suppliers must acknowledge a new PO through the Supplier Portal within <strong>3 business days</strong> of receipt, confirming quantities, pricing, and the requested delivery date.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">What happens if I can't meet the requested delivery date?</p>
+        <p class="a">Propose an alternate date directly on the PO acknowledgment screen. Your buyer will be notified automatically and will confirm or renegotiate the date within 2 business days.</p>
+      </div>
+
+      <div class="qa">
+        <p class="q">Can a purchase order be changed after acknowledgment?</p>
+        <p class="a">Yes — the buyer may issue a revised PO reflecting a change in quantity, price, or date. Revised POs must be re-acknowledged using the same 3-business-day window.</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="contact">
+      <h2>05</h2>
+      <h3 class="section-title">Contact Support</h3>
+      <div class="contact-card">
+        <h3>Supplier Support Desk</h3>
+        <p>For questions not answered above, reach the Supplier Support Desk directly.</p>
+        <div class="contact-grid">
+          <div class="item"><div class="k">Email</div><div class="v">supplier.support@northfieldsemi-portal.com</div></div>
+          <div class="item"><div class="k">Phone</div><div class="v">+1 (555) 019-4471 (Mon–Fri, 8am–6pm ET)</div></div>
+          <div class="item"><div class="k">Portal</div><div class="v">portal.northfieldsemi.example.com</div></div>
+          <div class="item"><div class="k">Response time</div><div class="v">Within 2 business days</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  Mock public-facing content created for Copilot Studio public-website knowledge-source training (Experiment 6). Northfield Semiconductor is a fictional entity; all figures, terms, and contact details are illustrative only. This page intentionally contains no internal approval thresholds or supplier-specific data.
+</footer>
+
+</body>
+</html>
